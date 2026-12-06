@@ -1,5 +1,5 @@
 # About Me :
-I’m currently working on personal and academic web development projects using modern frameworks(React; NodeJs; NestJs).
+I’m currently working on personal and academic web development projects using modern frameworks (React; NodeJs; NestJs).
 <br>
 <br> I’m looking to collaborate on web applications, open-source projects, and innovative tech ideas.
 <br>
