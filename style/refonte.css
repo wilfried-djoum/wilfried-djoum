@@ -1,29 +1,20 @@
-/* ==========================================================
-   Refonte (maquette) : accueil + section Flexyri
-   Chargé après style.css : n'écrase que ce qui est nécessaire.
-   ========================================================== */
-
 :root {
     --ink: #262626;          /* fond le plus sombre, sous l'anthracite */
     --line: #4a4a4a;         /* filets et bordures discrètes */
     --muted: #b9b9b9;        /* texte secondaire */
     --font-title: "Montserrat Alternates", sans-serif;
     --font-mono: "IBM Plex Mono", ui-monospace, monospace;
-    /* heptagone : le motif des fonds, réutilisé comme signature */
     --hepta: polygon(50% 2%, 87.5% 20.1%, 96.8% 60.7%, 70.8% 93.3%, 29.2% 93.3%, 3.2% 60.7%, 12.5% 20.1%);
 }
 
-/* les ancres ne passent plus sous le menu fixe */
 section[id] {
     scroll-margin-block-start: 6em;
 }
 
-/* L'ancien `* { transition }` animait tout : on le coupe ici. */
 .hero *, .case * {
     transition: none;
 }
 
-/* ---------- Menu : burger plus tôt pour éviter les liens collés ---------- */
 @media (max-width: 1000px) {
     .navheader .container .row .links ul .linklinks {
         display: none;
