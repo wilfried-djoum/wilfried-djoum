@@ -499,22 +499,40 @@ body {
     background: var(--bgColor);
 }
 
-.hero__photo-vide {
-    inline-size: min(380px, 80vw);
-    aspect-ratio: 4 / 5;
+/* l'avatar posé sur un heptagone sombre, la tête dépasse par le haut */
+.hero__portrait {
+    position: relative;
+    inline-size: min(400px, 80vw);
+    aspect-ratio: 1;
     display: grid;
-    place-items: center;
-    text-align: center;
-    border: 2px dashed var(--whiteColor);
-    border-radius: 12px;
-    background: rgba(38, 38, 38, .85);
+    place-items: end center;
 }
 
-.hero__photo-vide p {
-    font-family: var(--font-mono);
-    font-size: 13px;
-    line-height: 1.6;
-    color: var(--whiteColor);
+.hero__portrait::before {
+    content: "";
+    position: absolute;
+    inset: 14% 0 0;
+    clip-path: var(--hepta);
+    background: var(--ink);
+}
+
+.hero__photo .hero__portrait img {
+    position: relative;
+    inline-size: 78%;
+    block-size: auto;
+    margin-block-end: 9%;
+    filter: drop-shadow(0 18px 28px rgba(0, 0, 0, .4));
+    transition: transform .5s cubic-bezier(.2, .7, .2, 1);
+}
+
+.hero__portrait:hover img {
+    transform: translateY(-6px) rotate(-2deg);
+}
+
+@media (max-width: 1000px) {
+    .hero__portrait {
+        inline-size: min(320px, 75vw);
+    }
 }
 
 /* ==========================================================
@@ -1431,4 +1449,9 @@ form.formulaire {
     .stack-couches__label:not(:first-child) {
         margin-block-start: .6em;
     }
+}
+
+/* l'étiquette Flexyri se pose sur la base de l'heptagone, pas sur le visage */
+.hero__photo .hero__badge {
+    inset-block-end: -2%;
 }
