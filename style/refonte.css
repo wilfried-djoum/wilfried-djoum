@@ -1,7 +1,10 @@
 :root {
-    --ink: #262626;          /* fond le plus sombre, sous l'anthracite */
-    --line: #4a4a4a;         /* filets et bordures discrètes */
-    --muted: #b9b9b9;        /* texte secondaire */
+    --ink: #262626;
+    /* fond le plus sombre, sous l'anthracite */
+    --line: #4a4a4a;
+    /* filets et bordures discrètes */
+    --muted: #b9b9b9;
+    /* texte secondaire */
     --font-title: "Montserrat Alternates", sans-serif;
     --font-mono: "IBM Plex Mono", ui-monospace, monospace;
     --hepta: polygon(50% 2%, 87.5% 20.1%, 96.8% 60.7%, 70.8% 93.3%, 29.2% 93.3%, 3.2% 60.7%, 12.5% 20.1%);
@@ -11,7 +14,8 @@ section[id] {
     scroll-margin-block-start: 6em;
 }
 
-.hero *, .case * {
+.hero *,
+.case * {
     transition: none;
 }
 
@@ -348,7 +352,7 @@ section[id] {
     background: var(--bgColor);
 }
 
-.fenetre + .fenetre {
+.fenetre+.fenetre {
     margin-block-start: 1.4em;
 }
 
@@ -420,6 +424,7 @@ section[id] {
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1000px) {
+
     .hero__grille,
     .case__grille {
         grid-template-columns: 1fr;
@@ -884,6 +889,7 @@ a.projet:hover {
 
 /* ---------- Responsive des nouvelles sections ---------- */
 @media (max-width: 900px) {
+
     .apropos,
     .joindre {
         grid-template-columns: 1fr;
@@ -897,6 +903,7 @@ a.projet:hover {
 }
 
 @media (max-width: 500px) {
+
     .bloc,
     .case {
         padding-block: 4em;
@@ -1091,18 +1098,32 @@ form.formulaire {
     transition: opacity .5s ease, transform .5s cubic-bezier(.2, .7, .2, 1);
 }
 
-.menu-ouvert .menu-mobile__liens li:nth-child(1) { transition-delay: .18s; }
-.menu-ouvert .menu-mobile__liens li:nth-child(2) { transition-delay: .24s; }
-.menu-ouvert .menu-mobile__liens li:nth-child(3) { transition-delay: .30s; }
-.menu-ouvert .menu-mobile__liens li:nth-child(4) { transition-delay: .36s; }
-.menu-ouvert .menu-mobile__pied { transition-delay: .44s; }
+.menu-ouvert .menu-mobile__liens li:nth-child(1) {
+    transition-delay: .18s;
+}
+
+.menu-ouvert .menu-mobile__liens li:nth-child(2) {
+    transition-delay: .24s;
+}
+
+.menu-ouvert .menu-mobile__liens li:nth-child(3) {
+    transition-delay: .30s;
+}
+
+.menu-ouvert .menu-mobile__liens li:nth-child(4) {
+    transition-delay: .36s;
+}
+
+.menu-ouvert .menu-mobile__pied {
+    transition-delay: .44s;
+}
 
 .menu-mobile__pied {
     display: grid;
     gap: 1em;
 }
 
-.menu-mobile__pied > a {
+.menu-mobile__pied>a {
     font-family: var(--font-mono);
     font-size: 15px;
     color: var(--whiteColor);
@@ -1174,18 +1195,38 @@ form.formulaire {
     animation: balayer 1s cubic-bezier(.7, 0, .2, 1) both;
 }
 
-.avec-js .hero__intro > *,
+.avec-js .hero__intro>*,
 .avec-js .hero__nom span {
     animation: monter .8s cubic-bezier(.2, .7, .2, 1) both;
 }
 
-.avec-js .hero__statut { animation-delay: .25s; }
-.avec-js .hero__nom { animation-delay: .35s; }
-.avec-js .hero__nom span { animation-delay: .5s; }
-.avec-js .hero__role { animation-delay: .6s; }
-.avec-js .hero__texte { animation-delay: .7s; }
-.avec-js .hero__actions { animation-delay: .8s; }
-.avec-js .hero__liens { animation-delay: .9s; }
+.avec-js .hero__statut {
+    animation-delay: .25s;
+}
+
+.avec-js .hero__nom {
+    animation-delay: .35s;
+}
+
+.avec-js .hero__nom span {
+    animation-delay: .5s;
+}
+
+.avec-js .hero__role {
+    animation-delay: .6s;
+}
+
+.avec-js .hero__texte {
+    animation-delay: .7s;
+}
+
+.avec-js .hero__actions {
+    animation-delay: .8s;
+}
+
+.avec-js .hero__liens {
+    animation-delay: .9s;
+}
 
 .avec-js .hero__photo {
     animation: monter 1s cubic-bezier(.2, .7, .2, 1) .45s both;
@@ -1197,8 +1238,14 @@ form.formulaire {
 
 /* le point vert « en poste » respire doucement */
 @keyframes pulse {
-    0% { box-shadow: 0 0 0 0 rgba(64, 195, 81, .6); }
-    70%, 100% { box-shadow: 0 0 0 7px rgba(64, 195, 81, 0); }
+    0% {
+        box-shadow: 0 0 0 0 rgba(64, 195, 81, .6);
+    }
+
+    70%,
+    100% {
+        box-shadow: 0 0 0 7px rgba(64, 195, 81, 0);
+    }
 }
 
 .hero__statut .point {
@@ -1235,6 +1282,7 @@ form.formulaire {
 
 /* tout s'affiche sans mouvement si l'utilisateur l'a demandé */
 @media (prefers-reduced-motion: reduce) {
+
     .avec-js .anim,
     .avec-js .case__entete.anim .hepta {
         opacity: 1;
@@ -1368,7 +1416,7 @@ form.formulaire {
     margin-block-start: 1.4em;
 }
 
-.fenetres-duo .fenetre + .fenetre {
+.fenetres-duo .fenetre+.fenetre {
     margin-block-start: 0;
 }
 
@@ -1464,7 +1512,8 @@ form.formulaire {
     inset-inline-start: 3%;
     inset-block-end: 1.4em;
     inline-size: 52%;
-    z-index: 0;              /* sous la bande orange, qui la recouvre à droite */
+    z-index: 0;
+    /* sous la bande orange, qui la recouvre à droite */
     opacity: 0;
     transition: opacity 1.2s ease .8s;
     pointer-events: none;
@@ -1482,11 +1531,25 @@ form.formulaire {
     block-size: auto;
 }
 
-.hero__activite-grille rect { fill: rgba(255, 255, 255, .025); }
-.hero__activite-grille .n1 { fill: rgba(255, 255, 255, .06); }
-.hero__activite-grille .n2 { fill: rgba(255, 255, 255, .10); }
-.hero__activite-grille .n3 { fill: rgba(255, 157, 1, .13); }
-.hero__activite-grille .n4 { fill: rgba(255, 157, 1, .22); }
+.hero__activite-grille rect {
+    fill: rgba(255, 255, 255, .025);
+}
+
+.hero__activite-grille .n1 {
+    fill: rgba(255, 255, 255, .06);
+}
+
+.hero__activite-grille .n2 {
+    fill: rgba(255, 255, 255, .10);
+}
+
+.hero__activite-grille .n3 {
+    fill: rgba(255, 157, 1, .13);
+}
+
+.hero__activite-grille .n4 {
+    fill: rgba(255, 157, 1, .22);
+}
 
 .hero__activite-legende {
     display: block;
