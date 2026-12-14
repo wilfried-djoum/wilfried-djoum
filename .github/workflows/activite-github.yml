@@ -1,0 +1,32 @@
+# Met à jour data/activite-github.json chaque nuit.
+# Ne commite que si la grille a changé.
+name: Activité GitHub
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  maj:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node outils/activite-github.mjs
+      - name: Commiter si la grille a changé
+        run: |
+          if git diff --quiet data/activite-github.json; then
+            echo "Pas de changement"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/activite-github.json
+          git commit -m "chore: activité GitHub du $(date +%d/%m)"
+          git push
