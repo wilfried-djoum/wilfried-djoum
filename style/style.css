@@ -699,7 +699,7 @@ ul li a:hover::after {
 }
 
 /* responsive */
-@media(max-inline-size: 767px) {
+@media (max-width: 767px) {
     .timeline-items::before {
         inset-inline-start: 7px;
     }
@@ -1775,13 +1775,13 @@ ul li a:hover::after {
     color: var(--blackColor);
 }
 
-@media (max-inline-size: 800px) {
+@media (max-width: 800px) {
     .innerblocCompetence {
         inline-size: 30% !important;
     }
 }
 
-@media (max-inline-size: 500px) {
+@media (max-width: 500px) {
     .innerblocCompetence {
         inline-size: 100% !important;
         padding: auto 1em;
@@ -2208,7 +2208,7 @@ form {
     padding: 1em;
 }
 
-@media (max-inline-size: 1000px) {
+@media (max-width: 1000px) {
     form {
         inline-size: 50%;
     }
@@ -2222,7 +2222,7 @@ form {
     }
 }
 
-@media (max-inline-size: 800px) {
+@media (max-width: 800px) {
 
     .innerContact {
         flex-direction: column;
@@ -2374,25 +2374,25 @@ textarea {
 
 /* responsive  */
 
-@media (max-inline-size: 1600px) {
+@media (max-width: 1600px) {
     .reseauxSociaux {
         inline-size: 60%;
     }
 }
 
-@media (max-inline-size: 1300px) {
+@media (max-width: 1300px) {
     .reseauxSociaux {
         inline-size: 75%;
     }
 }
 
-@media (max-inline-size: 1100px) {
+@media (max-width: 1100px) {
     .header-body .container .rowRealisations .rowRealisations-item {
         inline-size: 100%;
     }
 }
 
-@media (max-inline-size: 1200px) {
+@media (max-width: 1200px) {
     .navheader .container .row .links {
         inline-size: 70%;
     }
@@ -2410,28 +2410,28 @@ textarea {
     }
 }
 
-@media (max-inline-size: 900px) {
+@media (max-width: 900px) {
 
     .card {
         inline-size: 50%;
     }
 }
 
-@media (max-inline-size: 700px) {
+@media (max-width: 700px) {
 
     .card {
         inline-size: 80%;
     }
 }
 
-@media (max-inline-size: 400px) {
+@media (max-width: 400px) {
 
     .card {
         inline-size: 100%;
     }
 }
 
-@media (max-inline-size: 1000px) {
+@media (max-width: 1000px) {
     .navheader .container .row .links {
         inline-size: 80%;
     }
@@ -2454,7 +2454,7 @@ textarea {
     }
 }
 
-@media (max-inline-size: 800px) {
+@media (max-width: 800px) {
     .navheader .container .row .links ul .linklinks {
         display: none;
     }
@@ -2475,13 +2475,13 @@ textarea {
     }
 }
 
-@media (max-inline-size: 800px) {
+@media (max-width: 800px) {
     .reseauxSociaux {
         inline-size: 70%;
     }
 }
 
-@media (max-inline-size: 500px) {
+@media (max-width: 500px) {
     /* .innerDescription { */
     /* border: 3px solid red; */
     /* } */

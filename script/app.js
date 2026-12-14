@@ -1,13 +1,6 @@
-// menu
-let menu = document.querySelector('.menuIcon');
-let navbar = document.querySelector('.menu');
+// le menu mobile est géré dans refonte.js
 var scrollBtn = document.querySelector("#ScrollToTop")
 
-menu.onclick = () => {
-    navbar.classList.toggle('active');
-    menu.classList.toggle('move')
-    bell.classList.remove('active')
-}
 
 
 // custom scroll bar
@@ -109,7 +102,8 @@ function removeClass(element, name) {
 }
 
 
-document.getElementById('contact-form').addEventListener('submit', function (event) {
+const contactForm = document.getElementById('contact-form');
+if (contactForm) contactForm.addEventListener('submit', function (event) {
     event.preventDefault();
 
     const submitButton = document.querySelector('.btnSubmit');
