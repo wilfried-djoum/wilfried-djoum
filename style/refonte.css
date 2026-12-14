@@ -1455,3 +1455,59 @@ form.formulaire {
 .hero__photo .hero__badge {
     inset-block-end: -2%;
 }
+
+/* ==========================================================
+   Activité GitHub en fond du hero, côté sombre, très discrète
+   ========================================================== */
+.hero__activite {
+    position: absolute;
+    inset-inline-start: 3%;
+    inset-block-end: 1.4em;
+    inline-size: 52%;
+    z-index: 0;              /* sous la bande orange, qui la recouvre à droite */
+    opacity: 0;
+    transition: opacity 1.2s ease .8s;
+    pointer-events: none;
+    /* s'efface vers la gauche */
+    mask-image: linear-gradient(to right, transparent, #000 18%);
+}
+
+.hero__activite.prete {
+    opacity: 1;
+}
+
+.hero__activite-grille {
+    display: block;
+    inline-size: 100%;
+    block-size: auto;
+}
+
+.hero__activite-grille rect { fill: rgba(255, 255, 255, .025); }
+.hero__activite-grille .n1 { fill: rgba(255, 255, 255, .06); }
+.hero__activite-grille .n2 { fill: rgba(255, 255, 255, .10); }
+.hero__activite-grille .n3 { fill: rgba(255, 157, 1, .13); }
+.hero__activite-grille .n4 { fill: rgba(255, 157, 1, .22); }
+
+.hero__activite-legende {
+    display: block;
+    margin-block-start: .6em;
+    text-align: end;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: rgba(255, 255, 255, .22);
+}
+
+/* on réserve sa place en bas du hero pour qu'elle ne passe pas sous les liens
+   (hauteur de la grille ≈ 52 % de la largeur × 7/53, plus la légende) */
+@media (min-width: 1001px) {
+    .hero {
+        padding-block-end: calc(6.9vw + 3.5em);
+    }
+}
+
+/* sur tablette et mobile, le hero est empilé : on garde la page légère */
+@media (max-width: 1000px) {
+    .hero__activite {
+        display: none;
+    }
+}

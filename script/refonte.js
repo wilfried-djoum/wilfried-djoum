@@ -83,3 +83,38 @@ if (!reduit && 'IntersectionObserver' in window) {
 
     cibles.forEach((el) => observateur.observe(el));
 }
+
+// Activité GitHub en fond du hero : une case par jour, 53 semaines en colonnes.
+(function () {
+    const svg = document.querySelector('.hero__activite-grille');
+    if (!svg) return;
+
+    fetch('data/activite-github.json')
+        .then(r => (r.ok ? r.json() : null))
+        .then(donnees => {
+            if (!donnees) return;
+            const PAS = 14;      // taille d'une case + espace
+            const CASE = 11;
+            const NS = 'http://www.w3.org/2000/svg';
+            const semaines = donnees.semaines;
+
+            svg.setAttribute('viewBox', `0 0 ${semaines.length * PAS} ${7 * PAS}`);
+            const frag = document.createDocumentFragment();
+            semaines.forEach((jours, x) => {
+                jours.forEach((niveau, y) => {
+                    if (niveau === null) return;
+                    const r = document.createElementNS(NS, 'rect');
+                    r.setAttribute('x', x * PAS);
+                    r.setAttribute('y', y * PAS);
+                    r.setAttribute('width', CASE);
+                    r.setAttribute('height', CASE);
+                    r.setAttribute('rx', 2);
+                    r.setAttribute('class', 'n' + niveau);
+                    frag.append(r);
+                });
+            });
+            svg.append(frag);
+            svg.closest('.hero__activite').classList.add('prete');
+        })
+        .catch(() => { /* sans données, le hero reste tel quel */ });
+})();
