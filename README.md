@@ -8,6 +8,7 @@ I’m currently working on personal and academic web development projects using 
 <br> I’m currently learning advanced JavaScript, software architecture, and cloud fundamentals. 
 <br>
 <br> Ask me about web development, software engineering,GitHub project, or tech in general.
+
 <br>
 
 
