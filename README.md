@@ -1,6 +1,5 @@
 # About Me :
 I’m currently working on personal and academic web development projects using modern frameworks (React; NodeJs; NestJs).
-
 <br>
 
 <br> 
