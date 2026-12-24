@@ -9,7 +9,6 @@ I’m looking to collaborate on web applications, open-source projects, and inno
 <br> I’m currently learning advanced JavaScript, software architecture, and cloud fundamentals. 
 <br>
 <br> Ask me about web development, software engineering,GitHub project, or tech in general.
-
 <br>
 
 
