@@ -4,6 +4,7 @@ I’m currently working on personal and academic web development projects using 
 <br>
 I’m looking to collaborate on web applications, open-source projects, and innovative tech ideas.
 <br> 
+
 <br> I’m looking for help with improving application architecture, performance optimization, and best development practices. 
 <br>
 <br> I’m currently learning advanced JavaScript, software architecture, and cloud fundamentals. 
